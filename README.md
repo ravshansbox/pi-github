@@ -33,3 +33,7 @@ Press Ctrl+C to stop after running agents finish, or press it twice to quit at o
 ## Security
 
 Anyone who can comment on the repo can instruct an agent that has full tools on your machine and your GitHub token. The worktree only separates git changes; it is not a sandbox. Run it in a container or as a separate user with a token limited to the repo if the repo is public.
+
+## Releases
+
+A push to `main` that passes the release checks creates a release, even for docs or CI changes. Features and breaking changes keep their usual version bumps; other changes get a patch release. Rapid pushes can be combined into one release.

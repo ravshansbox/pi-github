@@ -20,12 +20,12 @@
     "prepare": "tsc"
   },
   "dependencies": {
-    "@earendil-works/pi-coding-agent": "^1.4.0",
-    "typebox": "^1.4.3"
+    "@earendil-works/pi-coding-agent": "^1.9.0",
+    "typebox": "^1.4.8"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "semantic-release": "^25.0.9",
+    "@types/node": "^26.6.11",
+    "semantic-release": "^26.0.2",
     "typescript": "^7.0.2"
   },
   "repository": {
